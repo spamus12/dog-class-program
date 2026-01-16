@@ -61,12 +61,12 @@ public:
 /* Test code */
 int main() {
     // Object instantiation
-    Dog dog = Dog("Dotty", 3, "Texas Heeler");
+    Dog dog{ Dog("Dotty", 3, "Texas Heeler") };
 
     // Display information
-    std::string dogName = dog.get_name();
-    int dogAge = dog.get_age();
-    std::string dogBreed = dog.get_breed();
+    std::string dogName{ dog.get_name() };
+    int dogAge{ dog.get_age() };
+    std::string dogBreed{ dog.get_breed() };
 
     std::cout << "Name: " << dogName << std::endl;
     std::cout << "Age: " << dogAge << std::endl;
